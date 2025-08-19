@@ -1,0 +1,30 @@
+{
+    "exchanges": {
+        "Binance": {"maker_fee": 0.001, "taker_fee": 0.001},
+        "KuCoin": {"maker_fee": 0.001, "taker_fee": 0.001},
+        "Bybit": {"maker_fee": 0.00075, "taker_fee": 0.00075},
+        "MEXC": {"maker_fee": 0.002, "taker_fee": 0.002},
+        "Huobi": {"maker_fee": 0.002, "taker_fee": 0.002},
+        "Gate.io": {"maker_fee": 0.002, "taker_fee": 0.002}
+    },
+    "defaults": {
+        "initial_capital": 100.0,
+        "risk_per_trade": 0.01,
+        "leverage": 3,
+        "symbol": "BTC/USDT",
+        "timeframe": "15m",
+        "data_period": "60d",
+        "max_candles": 10000
+    },
+    "indicators": {
+        "EMA": {"short_period": 50, "long_period": 200},
+        "MACD": {"fast_period": 12, "slow_period": 26, "signal_period": 9}
+    },
+    "model": {
+        "xgboost": {"n_estimators": 200, "learning_rate": 0.1}
+    },
+    "valid_symbols": [
+        "BTC/USDT", "ETH/USDT", "XRP/USDT", "LTC/USDT", "BCH/USDT", "FLOKI/USDT", "DOGE/USDT",
+        "BTC-USD", "ETH-USD", "XRP-USD", "LTC-USD", "BCH-USD"
+    ]
+}
